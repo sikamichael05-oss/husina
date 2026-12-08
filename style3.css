@@ -1,0 +1,269 @@
+
+/* GENERAL STYLE */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff0f5;
+    font-family: Georgia, serif;
+    color: #87445f;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8c8dc;
+    padding: 15px 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px #eac2d2;
+}
+
+.logo {
+    color: #a9446b;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #87445f;
+    font-size: 19px;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    background-color: #e88caf;
+    color: white;
+}
+
+.navbar ul li a.active {
+    background-color: #d45d8c;
+    color: white;
+}
+
+/* HEADER */
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #d45d8c;
+    font-size: 40px;
+}
+
+header p {
+    color: #bd829b;
+    font-style: italic;
+    font-size: 17px;
+}
+
+.bow {
+    font-size: 55px;
+}
+
+/* MAIN CONTAINER */
+.main-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* INTRODUCTION */
+.intro-box {
+    background-color: #fce0eb;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 45px;
+    box-shadow: 0 4px 12px #eac2d2;
+}
+
+.intro-box h2 {
+    color: #d45d8c;
+}
+
+.intro-box p {
+    line-height: 1.8;
+}
+
+/* GALLERY TITLE */
+.section-title {
+    color: #d45d8c;
+    font-size: 28px;
+    margin-bottom: 35px;
+}
+
+/* GALLERY GRID */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: auto;
+}
+
+/* PHOTO CARD */
+.photo-card {
+    background-color: #fffafd;
+    padding: 15px;
+    border: 2px solid #f5c5d8;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px #eac2d2;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.photo-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #e6b7ca;
+}
+
+/* GALLERY IMAGES */
+.photo-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid #f8c8dc;
+    transition: 0.3s;
+}
+
+.photo-card img:hover {
+    transform: scale(1.03);
+}
+
+/* PHOTO CAPTIONS */
+.photo-caption {
+    padding: 15px 5px 5px;
+}
+
+.photo-caption h3 {
+    color: #d45d8c;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.photo-caption p {
+    color: #87445f;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FINAL MESSAGE */
+.final-message {
+    background-color: #fce0eb;
+    padding: 35px;
+    border-radius: 25px;
+    margin-top: 55px;
+    box-shadow: 0 4px 12px #eac2d2;
+}
+
+.final-icon {
+    font-size: 45px;
+}
+
+.final-message h2 {
+    color: #d45d8c;
+    font-size: 27px;
+}
+
+.final-message p {
+    line-height: 1.8;
+}
+
+.hearts {
+    color: #d45d8c;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    display: inline-block;
+    background-color: #e88caf;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    margin-top: 35px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #c45a83;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 35px;
+    color: #c58ca5;
+    font-style: italic;
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 900px) {
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        justify-content: center;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .photo-card {
+        padding: 12px;
+    }
+
+    .photo-card img {
+        height: 230px;
+    }
+
+    .final-message {
+        padding: 25px;
+    }
+
+}

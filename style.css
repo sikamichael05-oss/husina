@@ -1,0 +1,272 @@
+
+/* =================================
+   GENERAL PAGE STYLE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff0f5;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding: 30px;
+    color: #87445f;
+    font-size: 19px;
+}
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8c8dc;
+    padding: 15px 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px #eac2d2;
+}
+
+.logo {
+    color: #a9446b;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #87445f;
+    font-size: 19px;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    background-color: #e88caf;
+    color: white;
+}
+
+.navbar ul li a.active {
+    background-color: #d45d8c;
+    color: white;
+}
+
+/* =================================
+   MAIN CONTAINER
+================================= */
+
+.container {
+    background-color: #fffafd;
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    border: 2px solid #f5c5d8;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #eac2d2;
+}
+
+/* =================================
+   DECORATIVE BOW
+================================= */
+
+.bow {
+    font-size: 65px;
+}
+
+/* =================================
+   HEADINGS
+================================= */
+
+h1 {
+    color: #d45d8c;
+    font-size: 46px;
+}
+
+h2 {
+    color: #c45a83;
+    font-size: 35px;
+}
+
+h3 {
+    color: #d45d8c;
+    font-size: 27px;
+}
+
+/* =================================
+   PARAGRAPHS
+================================= */
+
+p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.subtitle {
+    color: #bd829b;
+    font-style: italic;
+    font-size: 21px;
+}
+
+/* =================================
+   DIVIDER
+================================= */
+
+.divider {
+    color: #e7a2bf;
+    margin: 25px;
+    font-size: 20px;
+}
+
+/* =================================
+   FRIEND'S PICTURE
+================================= */
+
+.friend-photo {
+    width: 80%;
+    max-width: 500px;
+    height: auto;
+    border: 8px solid white;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px #e6b7ca;
+    margin: 20px 0;
+}
+
+/* =================================
+   SURPRISE BUTTON
+================================= */
+
+button {
+    background-color: #e88caf;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    font-size: 19px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d45d8c;
+}
+
+/* =================================
+   SURPRISE MESSAGE
+================================= */
+
+#demo {
+    color: #d45d8c;
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 21px;
+}
+
+/* =================================
+   BIODATA PAGE LINK
+================================= */
+
+.biodata-btn {
+    display: inline-block;
+    background-color: #f5c5d8;
+    color: #87445f;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 19px;
+    border-radius: 30px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.biodata-btn:hover {
+    background-color: #d45d8c;
+    color: white;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+    margin-top: 35px;
+    color: #c58ca5;
+    font-style: italic;
+    font-size: 17px;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .navbar ul li a {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .friend-photo {
+        width: 100%;
+    }
+
+}

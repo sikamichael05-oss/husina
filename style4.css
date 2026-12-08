@@ -1,0 +1,357 @@
+
+/* =================================
+   GENERAL STYLE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff0f5;
+    font-family: Georgia, serif;
+    color: #87445f;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8c8dc;
+    padding: 15px 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px #eac2d2;
+}
+
+.logo {
+    color: #a9446b;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #87445f;
+    font-size: 16px;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    background-color: #e88caf;
+    color: white;
+}
+
+.navbar ul li a.active {
+    background-color: #d45d8c;
+    color: white;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: #d45d8c;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #bd829b;
+    font-style: italic;
+    font-size: 17px;
+}
+
+.bow {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+/* =================================
+   MAIN CONTAINER
+================================= */
+
+.main-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* =================================
+   INTRODUCTION BOX
+================================= */
+
+.intro-box {
+    background: linear-gradient(135deg, #fce0eb, #fffafd);
+    padding: 35px;
+    border-radius: 30px;
+    margin-bottom: 50px;
+    box-shadow: 0 5px 15px #eac2d2;
+    border: 2px dashed #e8a9c2;
+}
+
+.intro-box h2 {
+    color: #d45d8c;
+    font-size: 25px;
+}
+
+.intro-box p {
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* =================================
+   SECTION TITLE
+================================= */
+
+.section-title {
+    color: #d45d8c;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+/* =================================
+   FAVOURITE GRID
+================================= */
+
+.favourite-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* =================================
+   FAVOURITE CARDS
+================================= */
+
+.favourite-card {
+    position: relative;
+    background-color: #fffafd;
+    padding: 35px 25px;
+    border: 2px solid #f5c5d8;
+    border-radius: 30px;
+    box-shadow: 0 6px 15px #eac2d2;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.favourite-card:nth-child(even) {
+    background-color: #fce5ee;
+}
+
+.favourite-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px #e6b1c7;
+}
+
+/* CARD DECORATION */
+
+.favourite-card::before {
+    content: "♡";
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    font-size: 28px;
+    color: #e8a9c2;
+}
+
+/* CARD ICON */
+
+.card-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 85px;
+    height: 85px;
+    background-color: #f8c8dc;
+    border-radius: 50%;
+    font-size: 42px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px #eac2d2;
+}
+
+/* CARD HEADING */
+
+.favourite-card h3 {
+    color: #d45d8c;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+/* CARD TEXT */
+
+.favourite-card p {
+    color: #87445f;
+    line-height: 1.8;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+/* =================================
+   FINAL MESSAGE
+================================= */
+
+.final-message {
+    background-color: #fce0eb;
+    padding: 40px;
+    border-radius: 30px;
+    margin-top: 55px;
+    box-shadow: 0 5px 15px #eac2d2;
+    border: 2px dashed #e8a9c2;
+}
+
+.final-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.final-message h2 {
+    color: #d45d8c;
+    font-size: 28px;
+}
+
+.final-message p {
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.hearts {
+    color: #d45d8c;
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+/* =================================
+   BACK BUTTON
+================================= */
+
+.back-btn {
+    display: inline-block;
+    background-color: #e88caf;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    margin-top: 35px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background-color: #c45a83;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    margin-top: 35px;
+    color: #c58ca5;
+    font-style: italic;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .favourite-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .navbar ul li a {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .favourite-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-box {
+        padding: 22px;
+    }
+
+    .intro-box h2 {
+        font-size: 21px;
+    }
+
+    .favourite-card {
+        padding: 30px 20px;
+    }
+
+    .favourite-card h3 {
+        font-size: 20px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .final-message {
+        padding: 25px;
+    }
+
+    .final-message h2 {
+        font-size: 23px;
+    }
+}
